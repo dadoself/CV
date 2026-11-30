@@ -29,10 +29,12 @@ jobs:
       with:
         name: emrichen_output
         path: emrichen_output/
+        if-no-files-found: error
     - uses: actions/upload-artifact@v7
       with:
         name: rendercv_output
         path: rendercv_output/
+        if-no-files-found: error
     - uses: actions/upload-artifact@v7
       with:
         name: the_output
@@ -66,6 +68,8 @@ jobs:
         path: the_output/
     - uses: softprops/action-gh-release@v3
       with:
+        generate_release_notes: true
+        fail_on_unmatched_files: true
         files: |
           emrichen_output/**/*
           rendercv_output/**/*
