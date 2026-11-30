@@ -1,8 +1,9 @@
-name: Publish PDF
+name: Publish CV
 
 on:
   push:
     branches: [ "main" ]
+    tags: [ "v*" ]
   pull_request:
     branches: [ "main" ]
 
@@ -23,5 +24,16 @@ jobs:
     - run: pip install "rendercv[full]"
     - uses: extractions/setup-just@v4
     - run: just publish-all
-    - run: zip --recurse-paths the_output/emrichen_output.zip emrichen_output/
-    - run: zip --recurse-paths the_output/rendercv_output.zip rendercv_output/
+    - uses: actions/upload-artifact@v7
+      with:
+        name: emrichen_output
+        path: emrichen_output/
+    - uses: actions/upload-artifact@v7
+      with:
+        name: rendercv_output
+        path: rendercv_output/
+    - uses: actions/upload-artifact@v7
+      with:
+        name: the_output
+        path: the_output/
+        if-no-files-found: error
