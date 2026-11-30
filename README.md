@@ -162,7 +162,7 @@ When a version tag is pushed, the workflow:
 
 ### Versioning
 
-Releases follow a Calendar Versioning convention:
+Releases follow a [Calendar Versioning](https://calver.org/) convention:
 
 ```text
 vYYYY.0M.MODIFIER
