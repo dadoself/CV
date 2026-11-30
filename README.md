@@ -9,7 +9,6 @@ The project aims to maintain a shared, version-controlled source while producing
 [![Publish CV](https://github.com/dadoself/CV/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/dadoself/CV/actions/workflows/publish.yml)
 [![Latest Release](https://img.shields.io/github/v/release/dadoself/CV?label=latest%20release)](https://github.com/dadoself/CV/releases/latest)
 [![CalVer - YYYY.0M.MODIFIER](https://img.shields.io/badge/calver-YYYY.0M.MODIFIER-22bfda.svg)](https://calver.org/)
-[![Built with RenderCV](https://shields.io)](https://github.com/rendercv/rendercv)
 
 ## Download CV
 
@@ -83,8 +82,6 @@ The build process ensures that every expected profile and language produces a va
 │   └── summary.in.yaml
 ├── RenderCV.in.yaml
 ├── sections.in.yaml
-├── sections_en.in.yaml
-├── sections_it.in.yaml
 └── justfile
 ```
 
@@ -168,7 +165,7 @@ When a version tag is pushed, the workflow:
 Releases follow a Calendar Versioning convention:
 
 ```text
-vYYYY.MM.MODIFIER
+vYYYY.0M.MODIFIER
 ```
 
 For example:
