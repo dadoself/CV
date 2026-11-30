@@ -3,7 +3,7 @@ name: Publish CV
 on:
   push:
     branches: [ "main" ]
-    tags: [ "v*" ]
+    tags: [ "v20[0-9][0-9].[01][0-9].[a-z]+" ] # CalVer: YYYY.0M.MODIFIER
   pull_request:
     branches: [ "main" ]
 
@@ -11,6 +11,7 @@ permissions:
   contents: read
 
 jobs:
+
   build:
 
     runs-on: ubuntu-latest
@@ -37,3 +38,35 @@ jobs:
         name: the_output
         path: the_output/
         if-no-files-found: error
+
+  release:
+
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/download-artifact@v8
+      with:
+        name: emrichen_output
+        path: emrichen_output/
+        skip-decompress: true
+    - uses: actions/download-artifact@v8
+      with:
+        name: rendercv_output
+        path: rendercv_output/
+        skip-decompress: true
+    - uses: actions/download-artifact@v8
+      with:
+        name: the_output
+        path: the_output/
+    - uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          emrichen_output/**/*
+          rendercv_output/**/*
+          the_output/**/*
