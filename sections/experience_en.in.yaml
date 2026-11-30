@@ -32,13 +32,13 @@
   end_date: 2018-08
   location: !Var location_turin
   highlights:
-    - Led Android development, working with Clean Architecture and RxJava.
+    - Led Android development, applying Clean Architecture principles and working with RxJava.
     - Developed a proprietary indoor positioning system based on radio-frequency antennas and active tags.
     - Backend development using ASP.NET MVC.
     - Developed embedded C firmware for a timed medication dispenser, working with pointers and memory layout. Reorganized dynamically allocated data structures into contiguous memory.
     - Developed a C++-based interactive digital signage kiosk integrating FFmpeg for audio/video decoding and playback, and OpenCV for real-time face recognition.
     - Implemented a multithreaded architecture handling webcam capture, face recognition and media playback concurrently, managing synchronization between threads and coordinating the kiosk's behavior based on the presence of potential viewers.
-    - Applied RAII-oriented resource management practices in the C++ codebase.
+    - Applied RAII principles for resource management in the C++ codebase.
 - company: UBIQ Studio S.n.c.
   position: Software Engineer
   start_date: 2015-02
@@ -70,6 +70,7 @@
   highlights:
     - Studied GNU Radio, a software-defined radio and signal processing framework.
     - Developed C code examples for signal processing blocks and Python code to integrate and orchestrate the processing components.
+    - Produced technical documentation describing the framework and its components, along with the code examples.
 - company: Polytechnic University of Turin
   position: Internship
   date: 2006-07

@@ -32,11 +32,13 @@
   end_date: 2018-08
   location: !Var location_turin
   highlights:
-    - Responsabile sviluppo Android.
-    - Messa a punto della struttura delle app seguendo i concetti della Clean Architecture.
-    - Estensivo utilizzo di Reactive Streams (RxJava).
-    - Sviluppo di un sistema proprietario di posizionamento indoor, basato su antenne a radio frequenza e tag attivi.
-    - Sviluppo di backend su piattaforma ASP.NET MVC.
+    - Responsabile sviluppo Android, seguiti i concetti della Clean Architecture ed estensivo utilizzo di RxJava.
+    - Sviluppo di un sistema proprietario di localizzazione indoor basato su antenne a radiofrequenza e tag attivi.
+    - Sviluppo backend su piattaforma ASP.NET MVC.
+    - Sviluppo di firmware embedded in C, ottimizzazione layout della memoria. Riorganizzate le strutture dati allocate dinamicamente in aree di memoria contigue.
+    - Sviluppo di un totem interattivo in C++, integrati FFmpeg per la decodifica e la riproduzione audio/video e OpenCV per il riconoscimento facciale in tempo reale.
+    - Implementazione di un'architettura multithread per gestire contemporaneamente acquisizione video, riconoscimento facciale e riproduzione multimediale, curando la sincronizzazione tra thread e coordinando il sistema in base alla presenza di potenziali visitatori.
+    - Applicati i principi RAII per la gestione delle risorse nel codice C++.
 - company: UBIQ Studio S.n.c.
   position: Sviluppatore Software
   start_date: 2015-02
@@ -69,8 +71,9 @@
   date: 2007-07
   location: !Var location_turin
   highlights:
-    - Studio di GNU Radio, libreria Linux per l'elaborazione di segnali via software.
-    - Creazione di un esauriente documentazione e relativi esempi in codice C e Python.
+    - Studio di GNU Radio, framework per Software Defined Radio ed elaborazione digitale dei segnali.
+    - Sviluppo di esempi in codice C per i blocchi di elaborazione del segnale e in Python per integrare e coordinare i componenti del sistema.
+    - Redazione di documentazione tecnica approfondita sul framework, sui suoi componenti e sul loro utilizzo.
 - company: Politecnico di Torino
   position: Stage
   date: 2006-07
