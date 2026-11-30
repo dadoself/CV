@@ -85,7 +85,7 @@ settings:
     design:
     locale:
     typst_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV.typ"
-    pdf_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV_{lang}.pdf"
+    pdf_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV_{platform}_{lang}.pdf"
     markdown_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV.md"
     html_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV.html"
     png_path: !Format "OUTPUT_FOLDER/{platform}/{lang}/NAME_IN_SNAKE_CASE_CV.png"
