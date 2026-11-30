@@ -2,12 +2,14 @@
 
 **Professional profiles, maintained as code.**
 
-This repository contains my CVs in multiple languages and professional profiles, generated from structured YAML data using [RenderCV](https://rendercv.com/).
+This repository contains my CVs in multiple languages and professional profiles, generated from structured YAML data using [RenderCV](https://github.com/rendercv/rendercv).
 
 The project aims to maintain a shared, version-controlled source while producing tailored CVs for different professional roles and audiences.
 
 [![Publish CV](https://github.com/dadoself/CV/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/dadoself/CV/actions/workflows/publish.yml)
 [![Latest Release](https://img.shields.io/github/v/release/dadoself/CV?label=latest%20release)](https://github.com/dadoself/CV/releases/latest)
+[![CalVer - YYYY.0M.MODIFIER](https://img.shields.io/badge/calver-YYYY.0M.MODIFIER-22bfda.svg)](https://calver.org/)
+[![Built with RenderCV](https://shields.io)](https://github.com/rendercv/rendercv)
 
 ## Download CV
 
@@ -35,7 +37,7 @@ Each profile is available in English and Italian.
 
 | Technology | Purpose |
 |---|---|
-| [RenderCV](https://rendercv.com/) | CV generation and document rendering |
+| [RenderCV](https://github.com/rendercv/rendercv) | CV generation and document rendering |
 | [Emrichen](https://github.com/con2/emrichen) | YAML templating and configuration |
 | [Just](https://github.com/casey/just) | Build orchestration |
 | GitHub Actions | Continuous Integration and Release automation |
@@ -96,10 +98,10 @@ Generated files are kept separate from the source configuration:
 
 ### Requirements
 
-- Python 3.14
+- Python 3.10+
 - [Just](https://github.com/casey/just)
-- Emrichen
-- RenderCV
+- [Emrichen](https://github.com/con2/emrichen)
+- [RenderCV](https://github.com/rendercv/rendercv)
 
 Install the Python dependencies:
 
@@ -181,4 +183,4 @@ Each release represents a snapshot of the CVs generated from a specific Git revi
 
 ---
 
-*Built and maintained with [RenderCV](https://rendercv.com/), [Emrichen](https://github.com/con2/emrichen) and [Just](https://github.com/casey/just/).*
+*Built and maintained with [RenderCV](https://github.com/rendercv/rendercv), [Emrichen](https://github.com/con2/emrichen) and [Just](https://github.com/casey/just).*
